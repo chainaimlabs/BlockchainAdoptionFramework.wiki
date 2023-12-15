@@ -1,11 +1,11 @@
 Welcome to the BlockchainAdoptionFramework wiki!
 
 
-Blockchain Adoption
+# **Blockchain Adoption**
 
 Blockchain technology is widely regarded a raditcal innovation and is maturing fast. Fintech is leading the way. Many interesting concepts, pilots, use-cases have been developed.
 
-Public Blockchains Growth
+# **Public Blockchains Growth**
 
 The public blockchain have grown over the last 5-10 years for non-trivial use cases. Though full scale adoption is not yet there, there are niches that are maturing to scale. Examples are Payments, Defi, NFTS, Gaming and DAOs.
 
