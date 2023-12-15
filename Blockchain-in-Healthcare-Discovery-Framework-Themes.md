@@ -44,8 +44,7 @@ Stair stepping is a push strategy to continuously move away from older systems a
 
 Careful futureproofing and stair-stepping make operational teams comfortable to take calculated risks while constantly re-imagining blockchain enabled business transitions.
 
-
-## **[Blockchain Constructs - Network First]**(https://github.com/chainaimlabs/BlockchainAdoptionFramework/wiki/Blockchain%E2%80%90In%E2%80%90Healthcare%E2%80%90Discovery%E2%80%90Framework%E2%80%90Blockchain%E2%80%90Constructs)
+## **[Blockchain Constructs - Network First](https://github.com/chainaimlabs/BlockchainAdoptionFramework/wiki/Blockchain%E2%80%90In%E2%80%90Healthcare%E2%80%90Discovery%E2%80%90Framework%E2%80%90Blockchain%E2%80%90Constructs)**
 
 The blockchain constructs provide a systematic way of approaching discovery of blockchain based transformation.
 
