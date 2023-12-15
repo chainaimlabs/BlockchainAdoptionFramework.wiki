@@ -1,4 +1,5 @@
-# **Blockchain Constructs – Network first. **
+# **Blockchain Constructs – Network first**
+
 
 The blockchain constructs provide a systematic way of approaching discovery of blockchain based transformation. 
 
@@ -8,9 +9,9 @@ It must be noted that all data need NOT be stored on the blockchain, just enough
 
 An overall data fidelity strategy helps to prioritize the right chunks of work and to iteratively progress on consistent source of truth over time and on-demand reconciliations.
 
-**Provenance of process and data **
+## **Provenance of process and data **
 
-Using templated questions to evaluate provenance, timestamping and knowing “who did what” or “what was done when” would eliminate need for reactive analysis a time spent in excessive processing, inaccurate data, in the current processes (26). These provenance structures directly address and help the issues raised in review (26).
+Using templated questions to evaluate provenance, timestamping and knowing “who did what” or “what was done when” would eliminate need for reactive analysis a time spent in excessive processing, inaccurate data, in the current processes (26). These provenance structures directly address and help the issues raised in review.
 
 ## **Consensus Lens Evaluation** 
 
