@@ -20,9 +20,10 @@ The advantage of this approach was to always be ahead of the next opportunity to
 
     ### ** Blockchain Forum**
 
-           One of the biggest challenges as also evidenced by the studies (28) (29) is lack of technical experience. However, this must be a constant 
-           exercise, all along at various levels and not just a technical function. The template will include blockchain messaging, MOOCs, workshops, 
-           lunch-and-learns and happy hours every opportunity internally and externally. This must be part of the execution template.
+           One of the biggest challenges as also evidenced by the studies (28) (29) is lack of technical experience. 
+           However, this must be a constant exercise, all along at various levels and not just a technical function.
+           The template will include blockchain messaging, MOOCs, workshops, lunch-and-learns and happy hours
+           every opportunity internally and externally. This must be part of the execution template.
 
      ### **Partnerships**
 
