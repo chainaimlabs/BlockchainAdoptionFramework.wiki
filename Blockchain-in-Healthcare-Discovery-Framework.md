@@ -8,28 +8,30 @@ The Blockchain in healthcare Discovery framework is generic and has been assembl
 
 The framework components are explained below.
 
-## **Organizational: ** A particularly important part of the framework is to model and capture.
+## **Organizational:**
+
+A particularly important part of the framework is to model and capture.
 
 a.	Top management support
+
 b.	Multi-Level stakeholder support
+
 c.	Internal and External Stakeholders
-
-[Blockchain in Healthcare Discovery Framework](Blockchain-in-Healthcare-Discovery-Framework/Themes)
-
 
 
 to clearly articulate the engagement, learning, and transformation process conducive for blockchain based transformation.
 
 
 
-Figure 1. Blockchain Discovery
+**Figure 1. Blockchain Discovery**
  
 
 
 The primary concept was to start with the end state in mind and have a network view always, in every touchpoint with an incoming work request, (right to left) as opposed to most blockchain efforts which had a primary motivation of technical exploration only (left to right) shown in Fig1. The framework realized Blockchain needed Evangelism in enterprise contexts needs to have continuous budgets and efforts for sustaining the innovation. The framework had the following themes, team, and execution structures.
 
 
-[Blockchain in Healthcare Discovery Framework: Themes](Blockchain-in-Healthcare-Discovery-Framework-Themes)
+**[Blockchain in Healthcare Discovery Framework: Themes](Blockchain-in-Healthcare-Discovery-Framework-Themes)**
 
-[Blockchain in Healthcare Discovery Framework: Themes](Blockchain-in-Healthcare-Discovery-Framework-Blockchain-Constructs)
+
+**[Blockchain in Healthcare Discovery Framework: Blockchain Constructs](Blockchain-in-Healthcare-Discovery-Framework-Blockchain-Constructs)**
 
