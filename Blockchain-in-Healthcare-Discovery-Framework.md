@@ -14,6 +14,10 @@ a.	Top management support
 b.	Multi-Level stakeholder support
 c.	Internal and External Stakeholders
 
+[Blockchain in Healthcare Discovery Framework](Blockchain-in-Healthcare-Discovery-Framework/Themes)
+
+
+
 to clearly articulate the engagement, learning, and transformation process conducive for blockchain based transformation.
 
 
