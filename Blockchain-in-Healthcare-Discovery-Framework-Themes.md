@@ -70,7 +70,8 @@ that will help advancing re-imagination along efficiencies for extended enterpri
 
 ## **Spirit of Requirements Versus Requirements**
 
-
+Blockchain based transformations need capabilities to elicit the true requirements in a network mode of operations instead of perceived requirements which tend to be narrow and unilateral from one organizations viewpoint. 
 
 ## **Execution Functions**
 
+The execution included focused sub-streams, and inter-twined co-ordination to elicit uncanny insights needed to differentiate emerging technology inflection points.
