@@ -46,6 +46,12 @@ Careful futureproofing and stair-stepping make operational teams comfortable to 
 
 ## **Blockchain Constructs - Network first**
 
+The blockchain constructs provide a systematic way of approaching discovery of blockchain based transformation.
+
+Blockchain is NOT just a technology update but rather a fundamental way of re-imagining business processes particularly among different companies, or disparate groups of an enterprise. The Network-First mindset of approaching systems design across the extended enterprise is needed to advance blockchain based transformations. 
+
+The framework has identified some constructs that will help advancing re-imagination along these lines. 
+
 ## **Spirit of Requirements Versus Requirements**
 
 ## **Execution Functions**
