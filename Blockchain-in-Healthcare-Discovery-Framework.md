@@ -1,6 +1,6 @@
 
 
-# # **The Blockchain in Healthcare Discovery Framework**
+# **The Blockchain in Healthcare Discovery Framework**
 
 The Blockchain in healthcare Discovery framework is generic and has been assembled after examining data and information flow patterns in healthcare and provides a structure from conception to execution for practitioners. Its early use has been instrumental in identifying and executing on a multi-party process in the payor setting but continuously evolves including cross-vertical learnings.
 
