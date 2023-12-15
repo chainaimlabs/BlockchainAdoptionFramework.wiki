@@ -43,9 +43,9 @@ Stair stepping is a push strategy to continuously move away from older systems a
 
 Careful futureproofing and stair-stepping make operational teams comfortable to take calculated risks while constantly re-imagining blockchain enabled business transitions.
 
-## **Blockchain Constructs Network first**
+## **Blockchain Constructs - Network first**
 
-## **Spirit of Requirements Versus Requirements **
+## **Spirit of Requirements Versus Requirements**
 
-## **Execution Functions **
+## **Execution Functions**
 
