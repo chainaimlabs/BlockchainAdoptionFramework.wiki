@@ -24,9 +24,9 @@ to clearly articulate the engagement, learning, and transformation process condu
 
 
 
-**Figure 1. Blockchain Discovery**
+                   **Figure 1. Blockchain Discovery**
  
-![Blockchain in Healthcare Discovery](https://github.com/chainaimlabs/BlockchainAdoptionFramework/blob/main/BIH-Discovery-Fig1.jpg)
+                   ![Blockchain in Healthcare Discovery](https://github.com/chainaimlabs/BlockchainAdoptionFramework/blob/main/BIH-Discovery-Fig1.jpg)
 
 
 
