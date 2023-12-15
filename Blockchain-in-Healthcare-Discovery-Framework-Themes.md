@@ -50,12 +50,22 @@ The blockchain constructs provide a systematic way of approaching discovery of b
 
 Blockchain is NOT just a technology update but rather a fundamental way of re-imagining business processes particularly among different companies, or disparate groups of an enterprise. The Network-First mindset of approaching systems design across the extended enterprise is needed to advance blockchain based transformations. 
 
-The framework has identified constructs (detailed in the blockchain constructs page ) such as 
+The framework has identified constructs ( detailed in the blockchain constructs page ) such as 
                 
+     Provenance of process and data
+     Consensus Lens Evaluation
+     Network Visualizations
+     Trust
+     Source of Truth
+     End-point Events
+     Connectivity Maps
+     Touch points Metrics
+     Privacy
+     Friction Maps
+     Interoperability
+     Standards              
 
-              
-
-that will help advancing re-imagination along these lines.
+that will help advancing re-imagination along efficiencies for extended enterprises.
 
 
 ## **Spirit of Requirements Versus Requirements**
