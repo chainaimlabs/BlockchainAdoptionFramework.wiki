@@ -44,15 +44,24 @@ Stair stepping is a push strategy to continuously move away from older systems a
 
 Careful futureproofing and stair-stepping make operational teams comfortable to take calculated risks while constantly re-imagining blockchain enabled business transitions.
 
-## **Blockchain Constructs - Network first**
+
+## **[Blockchain Constructs - Network First]**(https://github.com/chainaimlabs/BlockchainAdoptionFramework/wiki/Blockchain%E2%80%90In%E2%80%90Healthcare%E2%80%90Discovery%E2%80%90Framework%E2%80%90Blockchain%E2%80%90Constructs)
 
 The blockchain constructs provide a systematic way of approaching discovery of blockchain based transformation.
 
 Blockchain is NOT just a technology update but rather a fundamental way of re-imagining business processes particularly among different companies, or disparate groups of an enterprise. The Network-First mindset of approaching systems design across the extended enterprise is needed to advance blockchain based transformations. 
 
-The framework has identified some constructs that will help advancing re-imagination along these lines. 
+The framework has identified constructs (detailed in the blockchain constructs page ) such as 
+                
+
+              
+
+that will help advancing re-imagination along these lines.
+
 
 ## **Spirit of Requirements Versus Requirements**
+
+
 
 ## **Execution Functions**
 
