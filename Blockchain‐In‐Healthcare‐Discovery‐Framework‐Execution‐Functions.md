@@ -9,9 +9,9 @@ The execution included focused sub-streams, and inter-twined co-ordination to el
 
 ## **Starting from both ends of the framework to design for scale**
 
-A technical prove-out sub-stream progressed gradually cutting down the assumptions and increasing the complexities for a true at scale business adoption. One of the key objectives for this stream was enterprise systems integration at the eco-system level and future-proofing technologies. The prove-out included separating foundational blockchain elements from allied technologies and designing the interplay of allied technologies including AI models, data oracles, and orchestrators. This was especially important as technology matured rapidly to make sure designs were modular to be re-assembled as the subcomponents evolved.
+**A technical prove-out sub-stream **progressed gradually cutting down the assumptions and increasing the complexities for a true at scale business adoption. One of the key objectives for this stream was enterprise systems integration at the eco-system level and future-proofing technologies. The prove-out included separating foundational blockchain elements from allied technologies and designing the interplay of allied technologies including AI models, data oracles, and orchestrators. This was especially important as technology matured rapidly to make sure designs were modular to be re-assembled as the subcomponents evolved.
 
-**A cross functional sub-stream **studied the detailed flow of the existing processes observing everyday work and process agents and a time study for each operation. The current operational metrics were noted down to granular levels.
+**A cross functional sub-stream** studied the detailed flow of the existing processes observing everyday work and process agents and a time study for each operation. The current operational metrics were noted down to granular levels.
 The work for this sub-stream was to collect the requirements through the iterations but the key differentiator was to distill the true spirit of requirements. This was critical to be able to incorporate unconstrained thinking.
 
 ## **Discovery of inflection points in multi-party scale - constructs and what-ifs**
