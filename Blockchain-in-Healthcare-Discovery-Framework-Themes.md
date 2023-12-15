@@ -72,6 +72,6 @@ that will help advancing re-imagination along efficiencies for extended enterpri
 
 Blockchain based transformations need capabilities to elicit the true requirements in a network mode of operations instead of perceived requirements which tend to be narrow and unilateral from one organizations viewpoint. 
 
-## **Execution Functions**
+## **[Execution Functions](https://github.com/chainaimlabs/BlockchainAdoptionFramework/wiki/Blockchain%E2%80%90In%E2%80%90Healthcare%E2%80%90Discovery%E2%80%90Framework%E2%80%90Execution%E2%80%90Functions)**
 
 The execution included focused sub-streams, and inter-twined co-ordination to elicit uncanny insights needed to differentiate emerging technology inflection points.
