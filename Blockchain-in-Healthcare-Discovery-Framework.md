@@ -30,8 +30,8 @@ to clearly articulate the engagement, learning, and transformation process condu
 The primary concept was to start with the end state in mind and have a network view always, in every touchpoint with an incoming work request, (right to left) as opposed to most blockchain efforts which had a primary motivation of technical exploration only (left to right) shown in Fig1. The framework realized Blockchain needed Evangelism in enterprise contexts needs to have continuous budgets and efforts for sustaining the innovation. The framework had the following themes, team, and execution structures.
 
 
-**[Blockchain in Healthcare Discovery Framework: Themes](Blockchain-in-Healthcare-Discovery-Framework-Themes)**
+**[Blockchain In Healthcare Discovery Framework: Themes](Blockchain-In-Healthcare-Discovery-Framework-Themes)**
 
 
-**[Blockchain in Healthcare Discovery Framework: Blockchain Constructs](Blockchain-in-Healthcare-Discovery-Framework-Blockchain-Constructs)**
+**[Blockchain In Healthcare Discovery Framework: Blockchain Constructs](Blockchain-In-Healthcare-Discovery-Framework-Blockchain-Constructs)**
 
