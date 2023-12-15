@@ -21,7 +21,7 @@ This is a key evaluation that answers questions of whether the decision making i
 
 Visualizing data in network graphs helps re-imagination.
 
-## **Trust ** 
+## **Trust**
 
 In situations where counter party data is consumed, is it used directly (or) does it have verification routines. It is not uncommon for many enterprise processes to re-run validations with minimal incremental benefits, hence reducing efficiencies. Specifically, in the healthcare setting where the template was assessed, there were many such instances.
 
